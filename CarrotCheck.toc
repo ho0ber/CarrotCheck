@@ -1,7 +1,8 @@
 ## Interface: 16001, 11508, 20505, 30403
 ## Title: CarrotCheck
 ## Notes: Icon that warns when you're mounted without Carrot on a Stick, or dismounted with it still equipped. Click it to swap.
-## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Misc_Food_54
+## Version: 1.0.1
 ## SavedVariables: CarrotCheckDB
 
 CarrotCheck.lua
